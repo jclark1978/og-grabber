@@ -1,0 +1,217 @@
+--- previous
++++ current
+@@ -242,6 +242,7 @@
+ FGR-60F-3G4G FGR-60F-3G4G FGR-60F-3G4G-BDL-809-DD FC-10-F60FI-809-02-DD FC-10-F60FI-159-02-DD
+ FGR-60G FGR-60G FGR-60G-BDL-809-DD FC-10-GR60G-809-02-DD FC-10-GR60G-159-02-DD
+ FGR-60G-5G FGR-60G-5G FGR-60G-5G-BDL-809-DD FC-10-R60G5-809-02-DD FC-10-R60G5-159-02-DD
++FGR-60G-5G-M12 FGR-60G-5G-M12 FGR-60G-5G-M12-BDL-809-DD FC-10-R6G5M-809-02-DD FC-10-R6G5M-159-02-DD
+ FGR-60G-M12 FGR-60G-M12 FGR-60G-M12-BDL-809-DD FC-10-R60GM-809-02-DD FC-10-R60GM-159-02-DD
+ FGR-70F FGR-70F FGR-70F-BDL-809-DD FC-10-F70FB-809-02-DD FC-10-F70FB-159-02-DD
+ FGR-70G FGR-70G FGR-70G-BDL-809-DD FC-10-GR70P-809-02-DD FC-10-GR70P-159-02-DD
+@@ -283,6 +284,7 @@
+ | FGR-60F-3G4G | FGR-60F-3G4G | FGR-60F-3G4G-BDL-809-DD | FC-10-F60FI-809-02-DD | FC-10-F60FI-159-02-DD |
+ | FGR-60G | FGR-60G | FGR-60G-BDL-809-DD | FC-10-GR60G-809-02-DD | FC-10-GR60G-159-02-DD |
+ | FGR-60G-5G | FGR-60G-5G | FGR-60G-5G-BDL-809-DD | FC-10-R60G5-809-02-DD | FC-10-R60G5-159-02-DD |
++| FGR-60G-5G-M12 | FGR-60G-5G-M12 | FGR-60G-5G-M12-BDL-809-DD | FC-10-R6G5M-809-02-DD | FC-10-R6G5M-159-02-DD |
+ | FGR-60G-M12 | FGR-60G-M12 | FGR-60G-M12-BDL-809-DD | FC-10-R60GM-809-02-DD | FC-10-R60GM-159-02-DD |
+ | FGR-70F | FGR-70F | FGR-70F-BDL-809-DD | FC-10-F70FB-809-02-DD | FC-10-F70FB-159-02-DD |
+ | FGR-70G | FGR-70G | FGR-70G-BDL-809-DD | FC-10-GR70P-809-02-DD | FC-10-GR70P-159-02-DD |
+@@ -321,7 +323,6 @@
+ FAP-234G FAP-234G-X* FC-10-P234G-247-02-DD
+ FAP-241K FAP-241K-X* FC-10-P241K-247-02-DD
+ FAP-244K FAP-244K-X* FC-10-F244K-247-02-DD
+-FAP-432FR FAP-432FR-X* FC-10-F432FR-247-02-DD
+ FAP-432G FAP-432G-X* FC-10-P432G-247-02-DD
+ FAP-441K FAP-441K-X* FC-10-FP41K-247-02-DD
+ * Replace X with the country code.
+@@ -331,19 +332,19 @@
+ backhaul of an on-premise FortiGate with maximum wireless LTE/5G signal strength. FortiGate can centrally
+ manage FortiExtender.
+ FORTIEXTENDER BASE PRODUCT SUPPORT
+-FEX-101G FEX-101G-X* FC-10-X101G-247-02-DD
+ FER-511G FER-511G-X* FC-10-XR51G-247-02-DD
+ FEV-211F FEV-211F-X* FC-10-FG21F-247-02-DD
+ FEV-211F-AM FEV-211F-AM FC-10-FV21F-247-02-DD
+ FEV-212F FEV-212F-X* FC-10-FG22F-247-02-DD
+ FEV-212F-AM FEV-212F-AM FC-10-FV22F-247-02-DD
+ FEV-511G FEV-511G-X* FC-10-FV51G-247-02-DD
+-FEX-200F FEX-200F FC-10-X200F-247-02-DD
++FEW-50G-AM FEW-50G-AM FC-10-FA50G-247-02-DD
++FEW-50G-EA FEW-50G-EA FC-10-FE50G-247-02-DD
++FEX-101G FEX-101G-X* FC-10-X101G-247-02-DD
+ FEX-211G FEX-211G-X* FC-10-X211G-247-02-DD
+-FEX-311F FEX-311F FC-10-X311F-247-02-DD
+-FEX-511F FEX-511F FC-10-X511F-247-02-DD
+ FEX-511G FEX-511G-X* FC-10-FX51G-247-02-DD
+ FEX-511G-WIFI FEX-511G-WIFI-X* FC-10-XW51G-247-02-DD
++FEX-200F FEX-200F FC-10-X200F-247-02-DD
+ * Replace X with the country code.
+ 6
+ **Table 6.1**
+@@ -354,25 +355,24 @@
+ | FAP-234G | FAP-234G-X* | FC-10-P234G-247-02-DD |
+ | FAP-241K | FAP-241K-X* | FC-10-P241K-247-02-DD |
+ | FAP-244K | FAP-244K-X* | FC-10-F244K-247-02-DD |
+-| FAP-432FR | FAP-432FR-X* | FC-10-F432FR-247-02-DD |
+ | FAP-432G | FAP-432G-X* | FC-10-P432G-247-02-DD |
+ | FAP-441K | FAP-441K-X* | FC-10-FP41K-247-02-DD |
+ **Table 6.2**
+ | FORTIEXTENDER | BASE PRODUCT | SUPPORT |
+ | --- | --- | --- |
+-| FEX-101G | FEX-101G-X* | FC-10-X101G-247-02-DD |
+ | FER-511G | FER-511G-X* | FC-10-XR51G-247-02-DD |
+ | FEV-211F | FEV-211F-X* | FC-10-FG21F-247-02-DD |
+ | FEV-211F-AM | FEV-211F-AM | FC-10-FV21F-247-02-DD |
+ | FEV-212F | FEV-212F-X* | FC-10-FG22F-247-02-DD |
+ | FEV-212F-AM | FEV-212F-AM | FC-10-FV22F-247-02-DD |
+ | FEV-511G | FEV-511G-X* | FC-10-FV51G-247-02-DD |
+-| FEX-200F | FEX-200F | FC-10-X200F-247-02-DD |
++| FEW-50G-AM | FEW-50G-AM | FC-10-FA50G-247-02-DD |
++| FEW-50G-EA | FEW-50G-EA | FC-10-FE50G-247-02-DD |
++| FEX-101G | FEX-101G-X* | FC-10-X101G-247-02-DD |
+ | FEX-211G | FEX-211G-X* | FC-10-X211G-247-02-DD |
+-| FEX-311F | FEX-311F | FC-10-X311F-247-02-DD |
+-| FEX-511F | FEX-511F | FC-10-X511F-247-02-DD |
+ | FEX-511G | FEX-511G-X* | FC-10-FX51G-247-02-DD |
+ | FEX-511G-WIFI | FEX-511G-WIFI-X* | FC-10-XW51G-247-02-DD |
++| FEX-200F | FEX-200F | FC-10-X200F-247-02-DD |
+ Operational Technology (OT) Ordering Guide
+ Product Offerings and Ordering Information
+ FortiManager provides automation-driven centralized management. FortiManager allows end users to
+@@ -621,6 +621,9 @@
+ FortiPAM-VM - 5 to 9 users FC1-10-PAVUL-591-02-DD
+ FortiPAM-VM - 50 to 99 users FC4-10-PAVUL-591-02-DD
+ FortiPAM-VM - 250 or more users FC6-10-PAVUL-591-02-DD
++FortiPAM-VM – 1 to 9 concurrent sessions FC1-10-PAVUL-1303-02-DD
++FortiPAM-VM – 10 to 24 concurrent session FC2-10-PAVUL-1303-02-DD
++FortiPAM-VM – 250+ concurrent sessions FC6-10-PAVUL-1303-02-DD
+ FortiRecon scans the organization’s attack surface and identifies risks to assets. FortiGuard Threat intelligence
+ delivers early warning of risks to the organization through targeted, curated intelligence. It provides visibility into the
+ diverse threats to the organization and brand reputation, allowing customers to respond more quickly to incidents,
+@@ -657,6 +660,9 @@
+ | FortiPAM-VM - 5 to 9 users | FC1-10-PAVUL-591-02-DD |
+ | FortiPAM-VM - 50 to 99 users | FC4-10-PAVUL-591-02-DD |
+ | FortiPAM-VM - 250 or more users | FC6-10-PAVUL-591-02-DD |
++| FortiPAM-VM – 1 to 9 concurrent sessions | FC1-10-PAVUL-1303-02-DD |
++| FortiPAM-VM – 10 to 24 concurrent session | FC2-10-PAVUL-1303-02-DD |
++| FortiPAM-VM – 250+ concurrent sessions | FC6-10-PAVUL-1303-02-DD |
+ **Table 11.3**
+ | FORTIRECON | 500 ASSETS | 1000 ASSETS | 50000 ASSETS |
+ | --- | --- | --- | --- |
+@@ -717,51 +723,52 @@
+ | | |
+ | | |
+ Operational Technology (OT) Ordering Guide
+-FortiGuard OT Security Service Coverage – July 2026
++FortiGuard OT Security Service Coverage – November 2026
+ OT Application Control Signatures
+ No arrow: Only application/protocol detection → One arrow: Application/protocol and message inspection
+ [N]: Number of IPS signatures available ⇒Double arrows: Application/protocol, message, and parameter inspection
+-Allen-Bradley CSP EtherCAT UDP [2] Modbus RTU [8] → Rockwell FactoryTalk Live Data
+-Allen-Bradley DF1 [46] → Ethernet POWERLINK [63] Modbus TCP/IP [118] ⇒ Rockwell FactoryTalk RNA Alarming
+-Allen-Bradley PCCC [12] → Ethernet POWERLINK UDP Moxa UDP Device Discovery Rockwell FactoryTalk RNA Server Ping
+-Aveva PI System EtherNet/IP [11] ⇒ MTConnect Rockwell FactoryTalk View Point
+-BACnet [130] → Ewon M2web Niagara Fox Rockwell FactoryTalk View SE
+-Beckhoff AMS [9] → Ewon Talk2M Access oBIX SafetyNET p RTFN CDC [1]
+-Bristol BSAP Ewon Talk2M VPN OCPP [125] → SafetyNET p RTFN CMS [6]
+-CC-Link IE Field Basic SLMP EMT [2] FactorySuite NMXSVC Omron FINS [59] → SafetyNET p RTFN MSC [6]
+-CC-Link IE Field Basic SLMP MT [2] FANUC FOCAS [33] → OPC AE [67] → SECS-II/GEM [240] →
+-CC-Link IE Field Basic SLMP ST [2] FL-NET [30] → OPC DA [110] → SEL Fast Messaging [33] →
+-CC-Link IE TSN [8] GE EGD [8] → OPC HDA [66] → Siemens Epoc EDM
+-CIP [129] GE SRTP [20] → OPC HDA Automation [11] → Siemens LOGO [6] →
+-Cisco CDP GOOSE OPC IOPCCommon [5] Siemens OCG ATCS [562] →
+-CN/IP CEA-852 [14] → HART-IP [29] → OPC IOPCEnumGUID [4] Siemens S7 [46] ⇒
+-CoAP [4] → IEC 60870-5-104 [86] ⇒ OPC IOPCServerList [3] Siemens S7 1200 [3] →
+-CODESYS [101] → IEC 60870-6 (ICCP/TASE.2) [41] → OPC IOPCServerList2 [3] Siemens S7 Plus [22] →
+-DDSI-RTPS IEC 61850 [44] → OPC IOPCShutdown Siemens SIMATIC CAMP [6]
+-Device Level Ring [10] → IEC 61850-90-5 R-GOOSE OPC UA [44] → STANAG 4406 Military Messaging [1]
+-Digi ADDP [8] → IEC 61850-90-5 R-SV OpenADR [28] STANAG 5066
+-Digi RealPort (Net C/X) IEC 62056 DLMS/COSEM [8] → OSIsoft Asset Framework SUS Ethernet IO Protocol [66]
+-Digi RealPort (Net C/X) DNP3 [37] ⇒ IEEE 1278.2 DIS [46] → Panasonic MEWTOCOL [22] → ToolsNet Open Protocol
+-Direct Message Profile [5] → IEEE C37.118 Synchrophasor [13] → Panasonic MEWTOCOL-DAT [4] TRDP [10] →
+-DNP3 [57] Inductive Automation Ignition PLANET Management Protocol Triconex TSAA [8] →
+-ECHONET Lite [138] → ISO 9506 MMS [85] → Profinet CBA [27] → TriStation [212] →
+-ECOM100 ITCM [21] → Profinet IO [4] → Unitronics PCOM [40] →
+-ELCOM 90 [9] → KNXnet/IP (EIBnet/IP) [15] → Profinet RT [18] → V2G EXI
+-Emerson DeltaV LonTalk IEC14908-1 CNP [4] → RaSTA [17] V2G SDP
+-Emerson ROC Matrikon OPC Tunneller Raymond iWarehouse Gateway Veeder-Root ATG
+-Ether-S-Bus [119] → Matter Protocol PBKDFParamRequest Rockwell Drive Peripheral Interface [7] Vnet/IP
++Allen-Bradley CSP Ethernet POWERLINK [63] → Modbus TCP/IP [118] ⇒ Rockwell FactoryTalk RNA Alarming
++Allen-Bradley DF1 [46] → Ethernet POWERLINK UDP Moxa UDP Device Discovery Rockwell FactoryTalk RNA Server Ping
++Allen-Bradley PCCC [12] → EtherNet/IP [11] → MTConnect Rockwell FactoryTalk View Point
++ASTERIX [85] → Ewon M2web Niagara Fox Rockwell FactoryTalk View SE
++Aveva PI System Ewon Talk2M Access oBIX SafetyNET p RTFN CDC [1] →
++BACnet [130] → Ewon Talk2M VPN OCPP [125] → SafetyNET p RTFN CMS [6] →
++Beckhoff AMS [9] → FactorySuite NMXSVC Omron FINS [59] → SafetyNET p RTFN MSC [6] →
++Bristol BSAP FANUC FOCAS [33] → OPC AE [67] → SECS-II/GEM [240] →
++CC-Link IE Field Basic SLMP EMT [2] → FL-NET [30] → OPC DA [110] → SEL Fast Messaging [33] →
++CC-Link IE Field Basic SLMP MT [2] → GE EGD [8] → OPC HDA [66] → Siemens Epoc EDM
++CC-Link IE Field Basic SLMP ST [2] → GE SRTP [20] → OPC HDA Automation [11] → Siemens LOGO [6] →
++CC-Link IE TSN [8] → GE Vernova iFIX OPC IOPCCommon [5] → Siemens OCG ATCS [562] →
++CIP [130] ⇒ GOOSE OPC IOPCEnumGUID [4] → Siemens S7 [46] ⇒
++CN/IP CEA-852 [14] → HART-IP [29] → OPC IOPCServerList [3] → Siemens S7 1200 [3] →
++CoAP [4] → IEC 60870-5-104 [86] ⇒ OPC IOPCServerList2 [3] → Siemens S7 Plus [22] →
++CODESYS [101] → IEC 60870-6 (ICCP/TASE.2) [41] → OPC IOPCShutdown Siemens SIMATIC CAMP [6] →
++DDSI-RTPS IEC 61850 [44] → OPC UA [44] → STANAG 4406 Military Messaging [1] →
++Device Level Ring [10] → IEC 61850-90-5 R-SV OpenADR [28] → STANAG 5066
++Digi ADDP [8] → IEC 62056 DLMS/COSEM [8] → OSIsoft Asset Framework SUS Ethernet IO Protocol [66] →
++Digi RealPort (Net C/X) IEEE 1278.2 DIS [46] → Panasonic MEWTOCOL [22] → ToolsNet Open Protocol
++Digi RealPort (Net C/X) DNP3 [37] ⇒ IEEE C37.118 Synchrophasor [13] → Panasonic MEWTOCOL-DAT [4] → TRDP [10] →
++Direct Message Profile [5] → Inductive Automation Ignition PLANET Management Protocol Triconex TSAA [8] →
++DNP3 [65] → ISO 9506 MMS [85] → Profinet CBA [27] → TriStation [212] →
++ECHONET Lite [138] → ITCM [21] → Profinet IO [4] → Unitronics PCOM [40] →
++ECOM100 KNXnet/IP (EIBnet/IP) [15] → Profinet RT [18] → V2G EXI
++ELCOM 90 [9] → Leadshine [5] ⇒ R-GOOSE [4] → V2G SDP
++Emerson DeltaV LonTalk IEC14908-1 CNP [4] → RaSTA [17] → Veeder-Root ATG
++Emerson ROC Matrikon OPC Tunneller Raymond iWarehouse Gateway Vnet/IP
++Ether-S-Bus [119] → Matter Protocol PBKDFParamRequest Rockwell Drive Peripheral Interface [7] → Wibu-Systems CodeMeter
+ Ether-S-I/O [3] → Mitsubishi MELSEC [41] → Rockwell FactoryTalk AssetCentre WITS0
+ EtherCAT [13] → Mitsubishi MESOFT Rockwell FactoryTalk Diagnostic WITSML [7] →
++EtherCAT UDP [2] → Modbus RTU [8] → Rockwell FactoryTalk Live Data
+ OT Vulnerability Protection Signatures
+-Advantech [108] Inductive Automation [15] Schneider Electric [87]
+-ABB [50] InduSoft [11] Siemens [32]
+-CODESYS [12] LAquis [6] Scada-LTS [11]
+-Delta Electronics [50] Moxa [31] Socomec [11]
++Advantech [112] Inductive Automation [15] Schneider Electric [87]
++ABB [51] InduSoft [11] Siemens [36]
++CODESYS [12] LAquis [6] Scada-LTS [12]
++Delta Electronics [53] Moxa [31] Socomec [11]
+ DNP3 [6] mySCADA [9] Sierra Wireless [7]
+ Eaton [9] Mitsubishi [7] Voltronic [6]
+ Fuji [8] Omron [13] WECON [23]
+ Growatt [13] Planet Technologies [8]
+-GE [10] Rockwell [36]
++GE [10] Rockwell [36] Others [274]
+ For an up-to-date list of supported signatures, please visit https://www.fortiguard.com/services/ots.
+ Click here to submit a new signature request.
+ 13
+@@ -879,12 +886,18 @@
+ | | | |
+ | | | |
+ Operational Technology (OT) Ordering Guide
+-Industry Awards | Fortinet Accolades
++Industry Awards
++& Fortinet Accolades
+ Learn about our industry awards for our innovations, solutions, and programs.
+ FortiGate Rugged FortiGate Rugged FortiGate Rugged FortiGate Rugged
+ 70F 70G 70G-5G Dual 50G-5G / 70G-5G
++Certified Product Capabilities
++FortiOS is certified to IEC 62443-4-2 at Security Level 4, the highest component security level in the standard, spanning all
++seven foundational requirement categories. FortiOS is also evaluated under Common Criteria, and every appliance ships with a
++Trusted Platform Module for hardware-anchored key storage, and firmware integrity verification.
++Visit Fortinet Trust Resource Center to learn more about the certifications.
+ Fortinet Training and Certification
+-FCSS – OT Security Training and Certification
++Industry Certification: OT Security Architect
+ This course focuses on securing OT infrastructures using Fortinet solutions. It covers designing, deploying, administering,
+ and monitoring FortiGate, FortiNAC, FortiAnalyzer, and FortiSIEM devices to secure OT infrastructures. These skills provide a
+ comprehensive understanding of designing, implementing, and operating an OT security solution based on Fortinet products.
+@@ -900,5 +913,5 @@
+ that expressly warrants that the identified product will perform according to certain expressly-identified performance metrics and, in such event, only the specific performance metrics expressly identified in such binding written contract shall be binding on Fortinet. For absolute clarity, any
+ such warranty will be limited to performance in the same ideal conditions as in Fortinet’s internal lab tests. Fortinet disclaims in full any covenants, representations, and guarantees pursuant hereto, whether express or implied. Fortinet reserves the right to change, modify, transfer, or otherwise
+ revise this publication without notice, and the most current version of the publication shall be applicable.
+-July 17, 2026 3:34 PM
+-OT-OG-R25-170726
++November 17, 2026 6:03 PM
++OT-OG-R26-121126
