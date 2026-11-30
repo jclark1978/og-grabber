@@ -260,7 +260,7 @@ CRITERIA EDGE DEVICES CENTRAL MANAGEMENT + WORKER
 VM/HW Appliance VM Edge 100G Edge 100H Edge VMS 100G Rugged 1000G
 Base Unit FDC-100G FDE-100H FDR-100G FDC-1000G
 Decoy VMs N/A N/A N/A 20 8 30
-VLANs 2-128 2-128 2-128 2-256 2-48 2-256
+VLANs 2-128 2-128 2-128 2-256 2-256 2-256
 FC1-10-DR1HG-495- FC1-10-DC1KG-495-
 VLAN and FortiGuard Subscription N/A N/A
 FC-10-DE1HH-1405- FC1-10-DCVMS-496- 02-DD 02-DD
@@ -314,30 +314,30 @@ Managed by Fortinet-hosted Central Management Platform
 Customer Requirements: Single office with fewer than 20 VLANs. All deception services are hosted on-premises.
 ENTRIES SKU NOTES
 1 FDC-1000G Central FortiDeceptor appliance hosting decoys and deception services
-1 FC1-10-DC1KG-495-02-DD Deception Threat Intelligence Subscription for the FDC-1000G
+2 to 20 FC1-10-DC1KG-495-02-DD Deception Threat Intelligence Subscription for the FDC-1000G (minimum order of 2 and ideally covering all 20 VLANs).
 1 FC-10-DC1KG-247-02-DD FortiCare Premium Subscription for the FDC-1000G
 3. Enterprise with Branch Offices
-Customer Requirements: Headquarters with centralized deception services protecting 20 branch offices. Branches do not
-require local deception infrastructure.
+Customer Requirements: A headquarters with centralized deception services protecting 20 branch offices. The headquarters
+has 50 VLANs, while each branch office has 2 VLANs.
 Option A Using hardware-based:
 ENTRIES SKU NOTES
 1 FDC-1000G Central FortiDeceptor appliance hosting deception services
-1 FC1-10-FDCCM-497-02-DD Central Manager license for centralized management
-1 FC1-10-DC1KG-495-02-DD Deception Threat Intelligence Subscription for the FDC-1000G
 1 FC-10-DC1KG-247-02-DD FortiCare Premium Subscription for the FDC-1000G
-20 FDE-100H One 100H Edge Device deployed at each branch office
-20 FC-10-DE1HH-1405-02-DD Deception Threat Intelligence Subscription for the 20 FDE-100H Edge Devices
+50 FC1-10-DC1KG-495-02-DD Deception Threat Intelligence subscription for the 1000G. Includes 1 VLAN.
+20 FDE-100H FortiDeceptor 100H Edge Device deployed at each branch office
+20 FC-10-DE1HH-1405-02-DD Deception Threat Intelligence subscription for the FDE-100H. Includes 2 VLANs.
+21 FC1-10-FDCCM-497-02-DD Add-on Central Management seat license for each Deceptor device.
 Option B: Using VM-based:
 ENTRIES SKU NOTES
-1 FC1-10-DCVMS-496-02-DD Central FortiDeceptor appliance hosting deception services
-1 FC1-10-FDCCM-497-02-DD Central Manager license for centralized management
+90 FC1-10-DCVMS-496-02-DD Deceptor VMs Subscription. Includes 1 VLAN. (Need to stack up 50 VLANs on HQ plus 2 VLANs x 20 VMEs on branches)
 20 FC1-10-DCVME-248-02-DD FortiDeceptor appliance hosting deception services
+21 FC1-10-FDCCM-497-02-DD Central Manager license for centralized management
 4. OT Environment
-Customer Requirements: Protect an operational technology (OT) network with centralized management while keeping
-deception services isolated from the corporate IT environment.
+Customer Requirements: Protect an operational technology (OT) network with 2 VLANs while keeping deception services
+isolated from the corporate IT environment.
 ENTRIES SKU NOTES
 1 FDR-100G FortiDeceptor appliance for OT/industrial environments
-1 FC1-10-DR1HG-495-02-DD Deception Threat Intelligence Subscription for the FDR-100G
+2 FC1-10-DR1HG-495-02-DD Deception Threat Intelligence Subscription for the FDR-100G (for 2 VLANs)
 1 FC-10-DR1HG-247-02-DD FortiCare Premium Subscription for the FDR-100G
 6
 
@@ -424,7 +424,7 @@ Start by determining:
 • Desired deception coverage
 What are the minimum and maximum VLANs supported per appliance?
 Depending on the deployment model and subscription, the number of supported VLANs varies as follows: 2 to 128 VLANs on
-edge devices (VME, 100G, and 100H), 2 to 256 VLANs on VMs and the 1000G, and 2 to 48 VLANs on the 100G Rugged.
+edge devices (VME, 100G, and 100H), 2 to 256 VLANs on VMS, 1000G and 100G Rugged.
 How many decoys can one appliance deploy?
 The FortiDeceptor VMS, 1000G, and 100G Rugged appliances support up to 20, 30, and 8 Decoy VMs, respectively. The
 previous-generation 1000G supports up to 20 Decoy VMs.
@@ -465,25 +465,6 @@ No. Linux, IoT, SCADA, Cloud, and other built-in decoys are included with the su
 Note: Red Hat-based custom decoys require customer-supplied Red Hat subscriptions.
 Are Deception Tokens licensed separately?
 No. Deception Tokens are included with the FortiDeceptor subscription.
-Centralized Management
-How is the Central Manager licensed and ordered?
-The Central Manager license is based on the total number of FortiDeceptor appliances managed by the Central Manager,
-including the appliance hosting the Central Manager. Order one Central Manager license for each managed FortiDeceptor
-appliance. The license is uploaded only to the Central Manager.
-Which license should I use when deploying a Top Manager (TM)?
-Top Manager uses the same Central Manager license model. Order one Central Manager license per managed Central
-Manager.
-Best Practices
-What is the recommended deployment for multiple branch offices?
-Deploy FDC-100G Edge appliances at each branch and manage them centrally using an FDC-1000G or FDC-VM.
-Should I start with a single appliance?
-Yes. Customers can begin with a single appliance or DaaS deployment and expand by adding VLAN subscriptions or additional
-appliances as the environment grows.
-How should I order licenses for multiple appliances?
-Subscriptions and seat-based licenses should be ordered separately for each FortiDeceptor appliance to simplify deployment
-and license management.
-What is the best way to expand a deployment?
-Scale horizontally by adding additional FortiDeceptor appliances while managing them through a Central Manager.
 www.fortinet.com
 Copyright © 2026 Fortinet, Inc. All rights reserved. Fortinet®, FortiGate®, FortiCare® and FortiGuard®, and certain other marks are registered trademarks of Fortinet, Inc., and other Fortinet names herein may also be registered and/or common law trademarks of Fortinet. All other product or
 company names may be trademarks of their respective owners. Performance and other metrics contained herein were attained in internal lab tests under ideal conditions, and actual performance and other results may vary. Network variables, different network environments and other condi-
@@ -491,5 +472,5 @@ tions may affect performance results. Nothing herein represents any binding comm
 that expressly warrants that the identified product will perform according to certain expressly-identified performance metrics and, in such event, only the specific performance metrics expressly identified in such binding written contract shall be binding on Fortinet. For absolute clarity, any
 such warranty will be limited to performance in the same ideal conditions as in Fortinet’s internal lab tests. Fortinet disclaims in full any covenants, representations, and guarantees pursuant hereto, whether express or implied. Fortinet reserves the right to change, modify, transfer, or otherwise
 revise this publication without notice, and the most current version of the publication shall be applicable.
-October 2, 2026 7:43 AM
-FDC-OG-R30-20261001
+November 19, 2026 10:48 AM
+FDC-OG-R30-20261119

@@ -1,84 +1,32 @@
 {
   "baseline_initialized": [],
   "binary_only": [],
-  "checked_at": "2026-11-23T12:57:44.161808+00:00",
+  "checked_at": "2026-11-30T13:51:26.079525+00:00",
   "comparison_complete": true,
   "content_review_candidates": [
     {
       "added_skus": [
-        "FC-10-GT70G-1428-02-DD",
-        "FC-10-GT70G-1435-02-DD",
-        "FC-10-GT70G-809-02-DD"
+        "FDC-OG-R30-20261119"
       ],
       "detail": "Extracted content changed; review diff for material ordering impact before notifying.",
-      "diff_path": "changes/diffs/2026-11-23T125744.161808_0000/og-fortiguard.diff",
-      "guide_key": "og-fortiguard",
+      "diff_path": "changes/diffs/2026-11-30T135126.079525_0000/og-fortideceptor.diff",
+      "guide_key": "og-fortideceptor",
       "inventory_impact": "Mirrored text refreshed; review guide identity if replaced.",
       "kind": "content_changed",
-      "local_path": "01. Unified OS/og-fortiguard.md",
+      "local_path": "10. Advanced Threat Detection/og-fortideceptor.md",
       "lookup_impact": "Review model, SKU, bundle, licensing, and ordering-rule differences.",
-      "pdf_sha256": "2b3530213a5f734bfbd9751c195858cc810bb68837b940ffb0e240b405049717",
-      "previous_pdf_sha256": "bfce812abc8d94483f4c05496a4f8d44338dcacfa1f59808e1afabae4187451d",
-      "previous_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiguard.pdf",
+      "pdf_sha256": "021311bf6bcdc218c663f11ef990f79c973e26d50817ded2a043762e596c862e",
+      "previous_pdf_sha256": "d3a83ee5aa2cde5fc21298aab4ee502d6fd9b35b7238235c6eed0285b0630c10",
+      "previous_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortideceptor.pdf",
       "removed_skus": [
-        "FC-10-GT70G-809-02-D",
-        "FG-70G-"
+        "FDC-OG-R30-20261001"
       ],
-      "title": "FortiGate FortiGuard Subscriptions",
-      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiguard.pdf"
-    },
-    {
-      "added_skus": [
-        "FC-10-FA50G-247-02-DD",
-        "FC-10-FE50G-247-02-DD",
-        "FC-10-R6G5M-159-02-DD",
-        "FC-10-R6G5M-809-02-DD",
-        "FC1-10-PAVUL-1303-02-DD",
-        "FC2-10-PAVUL-1303-02-DD",
-        "FC6-10-PAVUL-1303-02-DD"
-      ],
-      "detail": "Extracted content changed; review diff for material ordering impact before notifying.",
-      "diff_path": "changes/diffs/2026-11-23T125744.161808_0000/og-operational-technology.diff",
-      "guide_key": "og-operational-technology",
-      "inventory_impact": "Mirrored text refreshed; review guide identity if replaced.",
-      "kind": "content_changed",
-      "local_path": "18. Vertical - Others/og-operational-technology.md",
-      "lookup_impact": "Review model, SKU, bundle, licensing, and ordering-rule differences.",
-      "pdf_sha256": "561a999b0569a8b389ab4898ef079717b9279928f3b3d8454847183d2d9796f2",
-      "previous_pdf_sha256": "960dbc9a254c66bcecab360c2e6158bf2783789c8bc296051dfa7f0634b46ca3",
-      "previous_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-operational-technology.pdf",
-      "removed_skus": [
-        "FAP-432FR",
-        "FAP-432FR-X*",
-        "FC-10-F432FR-247-02-DD",
-        "FC-10-X311F-247-02-DD",
-        "FC-10-X511F-247-02-DD",
-        "FEX-311F",
-        "FEX-511F"
-      ],
-      "title": "OT",
-      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-operational-technology.pdf"
+      "title": "FortiDeceptor",
+      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortideceptor.pdf"
     }
   ],
   "discovery_error": null,
-  "discovery_only": [
-    {
-      "detail": "Catalog identity/location changed; guide content unchanged.",
-      "guide_key": "og-fortimanagement",
-      "kind": "catalog_changed",
-      "local_path": "06. Unified SecOps Platform/og-fortimanagement.md",
-      "title": "FortiManagement Cloud",
-      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortimanagement.pdf"
-    },
-    {
-      "detail": "Catalog identity/location changed; guide content unchanged.",
-      "guide_key": "og-fortimanager",
-      "kind": "catalog_changed",
-      "local_path": "06. Unified SecOps Platform/og-fortimanager.md",
-      "title": "FortiManager",
-      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortimanager.pdf"
-    }
-  ],
+  "discovery_only": [],
   "discovery_verified": true,
   "qualifying_changes": [],
   "schema_version": 1,

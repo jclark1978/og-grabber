@@ -1,0 +1,34 @@
+{
+  "baseline_initialized": [],
+  "binary_only": [],
+  "checked_at": "2026-11-30T13:51:26.079525+00:00",
+  "comparison_complete": true,
+  "content_review_candidates": [
+    {
+      "added_skus": [
+        "FDC-OG-R30-20261119"
+      ],
+      "detail": "Extracted content changed; review diff for material ordering impact before notifying.",
+      "diff_path": "changes/diffs/2026-11-30T135126.079525_0000/og-fortideceptor.diff",
+      "guide_key": "og-fortideceptor",
+      "inventory_impact": "Mirrored text refreshed; review guide identity if replaced.",
+      "kind": "content_changed",
+      "local_path": "10. Advanced Threat Detection/og-fortideceptor.md",
+      "lookup_impact": "Review model, SKU, bundle, licensing, and ordering-rule differences.",
+      "pdf_sha256": "021311bf6bcdc218c663f11ef990f79c973e26d50817ded2a043762e596c862e",
+      "previous_pdf_sha256": "d3a83ee5aa2cde5fc21298aab4ee502d6fd9b35b7238235c6eed0285b0630c10",
+      "previous_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortideceptor.pdf",
+      "removed_skus": [
+        "FDC-OG-R30-20261001"
+      ],
+      "title": "FortiDeceptor",
+      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortideceptor.pdf"
+    }
+  ],
+  "discovery_error": null,
+  "discovery_only": [],
+  "discovery_verified": true,
+  "qualifying_changes": [],
+  "schema_version": 1,
+  "unverified": []
+}
