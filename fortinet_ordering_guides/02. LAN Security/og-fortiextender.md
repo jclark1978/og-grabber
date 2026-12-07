@@ -2,17 +2,35 @@
 
 Ordering Guide
 FortiExtender
-FortiExtenders are secure 5G/LTE gateways from Fortinet. They offer secure
-connectivity and enhanced network resiliency for businesses, supporting critical features
-such as wireless WAN, carrier failover, out of band management, LAN extensions via
-VxLAN over IPsec, WAN extensions, active/active connections, VRRP, split tunneling, and
-more. In this guide, you will find essential information about each FortiExtender model to
-help you appropriately size and scope your environment.
+FortiExtenders (FEX) are Fortinet’s secure 5G/LTE gateways, providing businesses with
+wireless WAN connectivity, enhanced network resiliency, and out-of-band management
+(OOBM) for FortiGate. They support dual-SIM and optional eSIM for carrier failovers.
+FortiExtenders offer flexible management and provisioning methods to meet business
+needs.
+1. Standalone Local Management: Manage FortiExtenders directly through their local
+GUI for smaller deployments or ad-hoc management needs.
+2. FortiGate Managed: FortiExtenders support two deployment modes with FortiGate,
+LAN Extension and WAN Extension, each addressing a distinct use case.
+a. FEX in LAN-Extension mode: A remote FortiExtender connected over LTE/5G uses VxLAN
+over IPsec to extend the FortiGate LAN, bringing devices behind the FortiExtender under
+FortiGate’s security and control. This is ideal for deployments requiring centralized protection
+and management of remote devices, with support for managing up to 1,024 FortiExtenders
+from a single FortiGate.
+b. FEX in WAN-Extension mode: A FortiExtender connected directly to FortiGate (in IP pass-
+through mode) provides primary or secondary wireless WAN connectivity and can also serve
+as a backup router in a VRRP configuration. Two FortiExtenders per FGT can be supported.
+3. FortiManagement Cloud: FortiExtenders can be managed through FortiManagement
+Cloud, Fortinet’s premier cloud management offering, providing centralized
+management, simplified deployment, unified visibility, and service provider support for
+mass provisioning and scalability.
+This ordering guide only provides essential information about each FortiExtender model
+to help you size and plan your deployment. For guidance tailored to your environment,
+contact your Fortinet sales representative for in-depth discussion.
 
 FortiExtender Ordering Guide
 Product Offerings
 ENTRY-LEVEL MID-RANGE HIGH-END
-Appliances 101G 211G 50G 511G 511G-WiFi
+APPLIANCES 101G 211G 50G 511G 511G-WIFI
 Number of Modems Single Modem Single Modem Single Modem Single Modem Single Modem
 Module Category CAT-6/LTE CAT-12/LTE 5G 5G 5G
 SIM Slots Dual SIM + eSIM Dual SIM + eSIM Dual SIM + eSIM Dual SIM + eSIM Dual SIM + eSIM
@@ -27,21 +45,22 @@ North America - - FEW-50G-AM - -
 EMEA/APAC/LATAM - - FEW-50G-EA - -
 Global FEX-101G FEX-211G - FEX-511G FEX-511G-WiFi-x
 FORTIGATE-MANAGED
-- - FC-10-FA50G-247-02-DD - -
-FC Premium Support - - FC-10-FE50G-247-02-DD - -
+FC Premium Support - - FC-10-FA50G-247-02-DD - -
+- - FC-10-FE50G-247-02-DD - -
 FC-10-X101G-247-02-DD FC-10-X211G-247-02-DD FC-10-FX51G-247-02-DD FC-10-XW51G-247-02-DD
-FORTIEDGE CLOUD
-MANAGED
-- - FC-10-FEXC0-583-02-DD - -
-FC Support + Management - - FC-10-FEXC0-583-02-DD - -
-FC-10-FEXC0-583-02-DD FC-10-FEXC0-583-02-DD - FC-10-FEXC2-583-02-DD FC-10-FEXC2-583-02-DD
+FORTIMANAGEMENT
+CLOUD
+FC Support + Management - - FC-10-MGT1E-583-02-DD - -
+- - FC-10-MGT1E-583-02-DD - -
+FC-10-MGT1E-583-02-DD FC-10-MGT2E-583-02-DD - FC-10-MGT2E-583-02-DD FC-10-MGT2E-583-02-DD
 2
 
 
 **Table 2.1**
 
-|  | ENTRY-LEVEL | MID-RANGE | HIGH-END |
-| --- | --- | --- | --- |
+|  | ENTRY-LEVEL | MID-RANGE |  | HIGH-END |  |
+| --- | --- | --- | --- | --- | --- |
+| APPLIANCES | 101G | 211G | 50G | 511G | 511G-WIFI |
 
 
 **Table 2.2**
@@ -64,7 +83,7 @@ FC-10-FEXC0-583-02-DD FC-10-FEXC0-583-02-DD - FC-10-FEXC2-583-02-DD FC-10-FEXC2-
 
 **Table 2.5**
 
-| FORTIEDGE CLOUD MANAGED |  |  |  |  |  |
+| FORTIMANAGEMENT CLOUD |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 
 
@@ -89,17 +108,17 @@ Wi-Fi (Built-in AP) YES YES Wi-Fi6 Wi-Fi6
 FortiGate LAN Extension YES YES YES YES
 FortiGate WAN Extension 2 per FGT 2 per FGT 2 per FGT 2 per FGT
 HARDWARE VARIANTS
-North America FEV-211F-AM-x FEV-212F-AM-x - -
+North America FEV-211F-AM FEV-212F-AM - -
 EMEA/APAC/LATAM FEV-211F-x FEV-212F-x - -
 Global - - FEV-511G-x FER-511G-x
 FORTIGATE-MANAGED
-FC-10-FV21F-247-02-DD FC-10-FV22F-247-02-DD - -
-FC Premium Support FC-10-FG21F-247-02-DD FC-10-FG22F-247-02-DD - -
+FC Premium Support FC-10-FV21F-247-02-DD FC-10-FV22F-247-02-DD - -
+FC-10-FG21F-247-02-DD FC-10-FG22F-247-02-DD - -
 - - FC-10-FV51G-247-02-DD FC-10-XR51G-247-02-DD
-FORTIEDGE-CLOUD MANAGED
-FC-10-FEXC2-583-02-DD FC-10-FEXC2-583-02-DD - -
-FC Support + Management FC-10-FEXC2-583-02-DD FC-10-FEXC2-583-02-DD - -
-- - FC-10-FEXC2-583-02-DD FC-10-FEXC2-583-02-DD
+FORTIMANAGEMENT CLOUD
+FC Support + Management FC-10-MGT4E-583-02-DD FC-10-MGT4E-583-02-DD - -
+FC-10-MGT4E-583-02-DD FC-10-MGT4E-583-02-DD - -
+- - FC-10-MGT4E-583-02-DD FC-10-MGT4E-583-02-DD
 3
 
 
@@ -130,7 +149,7 @@ FC Support + Management FC-10-FEXC2-583-02-DD FC-10-FEXC2-583-02-DD - -
 
 **Table 3.5**
 
-| FORTIEDGE-CLOUD MANAGED |  |  |  |  |
+| FORTIMANAGEMENT CLOUD |  |  |  |  |
 | --- | --- | --- | --- | --- |
 
 
@@ -164,7 +183,7 @@ tions may affect performance results. Nothing herein represents any binding comm
 that expressly warrants that the identified product will perform according to certain expressly-identified performance metrics and, in such event, only the specific performance metrics expressly identified in such binding written contract shall be binding on Fortinet. For absolute clarity, any
 such warranty will be limited to performance in the same ideal conditions as in Fortinet’s internal lab tests. Fortinet disclaims in full any covenants, representations, and guarantees pursuant hereto, whether express or implied. Fortinet reserves the right to change, modify, transfer, or otherwise
 revise this publication without notice, and the most current version of the publication shall be applicable.
-FEX-OG-R18-20250626
+FEX-OG-R19-20261005
 
 FortiExtender Ordering Guide
 www.fortinet.com
@@ -174,4 +193,4 @@ tions may affect performance results. Nothing herein represents any binding comm
 that expressly warrants that the identified product will perform according to certain expressly-identified performance metrics and, in such event, only the specific performance metrics expressly identified in such binding written contract shall be binding on Fortinet. For absolute clarity, any
 such warranty will be limited to performance in the same ideal conditions as in Fortinet’s internal lab tests. Fortinet disclaims in full any covenants, representations, and guarantees pursuant hereto, whether express or implied. Fortinet reserves the right to change, modify, transfer, or otherwise
 revise this publication without notice, and the most current version of the publication shall be applicable.
-FEX-OG-R18-20250626
+FEX-OG-R19-20261005

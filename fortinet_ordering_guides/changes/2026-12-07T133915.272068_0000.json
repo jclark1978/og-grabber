@@ -1,0 +1,39 @@
+{
+  "baseline_initialized": [],
+  "binary_only": [],
+  "checked_at": "2026-12-07T13:39:15.272068+00:00",
+  "comparison_complete": true,
+  "content_review_candidates": [
+    {
+      "added_skus": [
+        "FC-10-MGT1E-583-02-DD",
+        "FC-10-MGT2E-583-02-DD",
+        "FC-10-MGT4E-583-02-DD",
+        "FEX-OG-R19-20261005"
+      ],
+      "detail": "Extracted content changed; review diff for material ordering impact before notifying.",
+      "diff_path": "changes/diffs/2026-12-07T133915.272068_0000/og-fortiextender.diff",
+      "guide_key": "og-fortiextender",
+      "inventory_impact": "Mirrored text refreshed; review guide identity if replaced.",
+      "kind": "content_changed",
+      "local_path": "02. LAN Security/og-fortiextender.md",
+      "lookup_impact": "Review model, SKU, bundle, licensing, and ordering-rule differences.",
+      "pdf_sha256": "60a5d9ea71894988c867901a9c2d9b23acc33d5d7a301731ba29ae21c33e25ea",
+      "previous_pdf_sha256": "4167944fdc2d4086ba84c65213fc3864bab2dd0587a3733f4f663982c9848a45",
+      "previous_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiextender.pdf",
+      "removed_skus": [
+        "FC-10-FEXC0-583-02-DD",
+        "FC-10-FEXC2-583-02-DD",
+        "FEX-OG-R18-20250626"
+      ],
+      "title": "FortiExtender",
+      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiextender.pdf"
+    }
+  ],
+  "discovery_error": null,
+  "discovery_only": [],
+  "discovery_verified": true,
+  "qualifying_changes": [],
+  "schema_version": 1,
+  "unverified": []
+}
