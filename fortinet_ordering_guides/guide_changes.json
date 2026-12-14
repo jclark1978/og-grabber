@@ -1,33 +1,51 @@
 {
   "baseline_initialized": [],
   "binary_only": [],
-  "checked_at": "2026-12-07T13:39:15.272068+00:00",
+  "checked_at": "2026-12-14T19:28:44.162592+00:00",
   "comparison_complete": true,
   "content_review_candidates": [
     {
       "added_skus": [
-        "FC-10-MGT1E-583-02-DD",
-        "FC-10-MGT2E-583-02-DD",
-        "FC-10-MGT4E-583-02-DD",
-        "FEX-OG-R19-20261005"
+        "FC-10",
+        "FC1-10-FSCLD-1429-02-DD"
       ],
       "detail": "Extracted content changed; review diff for material ordering impact before notifying.",
-      "diff_path": "changes/diffs/2026-12-07T133915.272068_0000/og-fortiextender.diff",
-      "guide_key": "og-fortiextender",
+      "diff_path": "changes/diffs/2026-12-14T192844.162592_0000/og-fortisoc.diff",
+      "guide_key": "og-fortisoc",
       "inventory_impact": "Mirrored text refreshed; review guide identity if replaced.",
       "kind": "content_changed",
-      "local_path": "02. LAN Security/og-fortiextender.md",
+      "local_path": "06. Unified SecOps Platform/og-fortisoc.md",
       "lookup_impact": "Review model, SKU, bundle, licensing, and ordering-rule differences.",
-      "pdf_sha256": "60a5d9ea71894988c867901a9c2d9b23acc33d5d7a301731ba29ae21c33e25ea",
-      "previous_pdf_sha256": "4167944fdc2d4086ba84c65213fc3864bab2dd0587a3733f4f663982c9848a45",
-      "previous_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiextender.pdf",
-      "removed_skus": [
-        "FC-10-FEXC0-583-02-DD",
-        "FC-10-FEXC2-583-02-DD",
-        "FEX-OG-R18-20250626"
+      "pdf_sha256": "10c662d1e158a4d4819ea5e809b63a1af846776df8800de5c05c183b2f0894d2",
+      "previous_pdf_sha256": "1768885f6cfea88fdd8eff87194b2e60c4283db37b791a59eea7535de8cadf32",
+      "previous_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortisoc.pdf",
+      "removed_skus": [],
+      "title": "FortiSOC",
+      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortisoc.pdf"
+    },
+    {
+      "added_skus": [
+        "FC1-10-SOCAS-1424-02-DD",
+        "FC2-10-SOCAS-1424-02-DD",
+        "FC3-10-SOCAS-1424-02-DD",
+        "FC4-10-SOCAS-1424-02-DD",
+        "FC5-10-SOCAS-1424-02-DD"
       ],
-      "title": "FortiExtender",
-      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiextender.pdf"
+      "detail": "Extracted content changed; review diff for material ordering impact before notifying.",
+      "diff_path": "changes/diffs/2026-12-14T192844.162592_0000/og-socaas.diff",
+      "guide_key": "og-socaas",
+      "inventory_impact": "Mirrored text refreshed; review guide identity if replaced.",
+      "kind": "content_changed",
+      "local_path": "16. Managed Services/og-socaas.md",
+      "lookup_impact": "Review model, SKU, bundle, licensing, and ordering-rule differences.",
+      "pdf_sha256": "49ca67c9a4229ee0b9922546dbccee10413668823f65bc40b1f9b2e70785ee0c",
+      "previous_pdf_sha256": "b89867854ad43c451add40a6ae71de0897b66c5707335b45645d024d877962ac",
+      "previous_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-socaas.pdf",
+      "removed_skus": [
+        "FC1-10-SOCAS-1314-02-DD"
+      ],
+      "title": "FortiGuard SOCaaS",
+      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-socaas.pdf"
     }
   ],
   "discovery_error": null,
