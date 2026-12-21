@@ -5,43 +5,47 @@ FortiAppSec Cloud
 Web and API Security, Availability, and
 Performace
 The increase in hybrid and multi-cloud environments pushes
-organizations towards a comprehensive, unified solution
-to protect their applications. Fortinet’s FortiAppSec Cloud
-integrates Web Application Firewall, advanced bot protection,
-global load balancing, and threat analytics to offer centralized
-management, visibility, and policy consistency. With it,
-customers benefit from shored-up defense against evolving threats.
+organizations towards a comprehensive, unified solution to protect
+their applications. Fortinet’s FortiAppSec Cloud integrates Web
+Application Firewall, advanced bot protection, global load balancing,
+and threat analytics to offer centralized management, visibility,
+and policy consistency. With it, customers benefit from shored-up
+defense against evolving threats.
 How It Works:
-The FortiAppSec Cloud delivers multi-service capabilities by combining application
-security, service optimization, and threat analytics into a unified interface:
-• Web Application Firewall: AI/ML-based Web Application Firewall (WAF) that provides
-real-time protection against the OWASP Top 10 and zero-day attacks targeting web
-applications and APIs. It also includes Client-Side protection and Account Takeover
+The FortiAppSec Cloud delivers multi-service capabilities by combining application security,
+service optimization, and threat analytics into a unified interface:
+• Web Application Firewall: AI/ML-based Web Application Firewall (WAF) that provides real-time
+protection against the OWASP Top 10 and zero-day attacks targeting web applications and APIs.
+It also includes Client-Side protection and Account Takeover protection.
+• DDoS Protection: Secure all assets and ensure uptime with cloud-based Layer 3-7 DDoS
 protection.
-• DDoS Protection: Secure all assets and ensure uptime with cloud-based Layer 3-7
-DDoS protection.
-• Application Delivery (CDN, GSLB): Enhance application performance with full CDN
-capabilities and Global Server Load Balancing (GSLB) to optimize traffic and user
-experiences and ensure availability across data centers.
-• Advanced Bot Protection: Utilizes machine learning and behavior analysis to detect
-and mitigate malicious bot activities, protecting against automated attacks like account
-takeover, scraping, and fraud.
-• Client-Side Security: The Client-Side Protection service provides a unified interface
-for detecting, preventing, and managing browser-based threats and supporting PCI
-DSS 4.0 client-side security requirements.
-• Threat Analytics: Provides comprehensive visibility with real-time monitoring, enabling
-insights into traffic patterns, anomaly detection, and detailed attack analysis. Using
-ML to identify patterns it helps speed up alert security investigation and helps SOC
-analysts focus on the important threats.
+• Traffic Intelligence: Analyzes how visitors interact with your applications over time to spot
+hidden relationships and suspicious patterns. This exposes rogue AI agents, coordinated
+botnets, and slow-moving attacks that slip past traditional rules, enabling automatic protection
+without blocking legitimate users.
+• Application Delivery (CDN, GSLB): Enhance application performance with full CDN capabilities
+and Global Server Load Balancing (GSLB) to optimize traffic and user experiences and ensure
+availability across data centers.
+• Advanced Bot Protection: Utilizes machine learning and behavior analysis to detect and mitigate
+malicious bot activities, protecting against automated attacks like account takeover, scraping,
+and fraud.
+• Client-Side Security: The Client-Side Protection service provides a unified interface for
+detecting, preventing, and managing browser-based threats and supporting PCI DSS 4.0 client-
+side security requirements.
+• Threat Analytics: Provides comprehensive visibility with real-time monitoring, enabling insights
+into traffic patterns, anomaly detection, and detailed attack analysis. Using ML to identify
+patterns it helps speed up alert security investigation and helps SOC analysts focus on the
+important threats.
 
 FortiAppSec Cloud Ordering Guide
 FortiAppSec Cloud Plan Options
-FortiAppSec Cloud combines advanced web application firewall (WAF), API security, DDoS Protection, Advanced Bot Protection,
-Global Server Load Balancing (GSLB), Content Delivery Network and Threat Analytics into a single, unified platform.
+FortiAppSec Cloud combines advanced web application firewall (WAF), API security, DDoS Protection, Traffic Intelligence,
+Advanced Bot Protection, Global Server Load Balancing (GSLB), Content Delivery Network and Threat Analytics into a single,
+unified platform.
 FortiAppSec is offered in three tiers to fit a range of customer needs:
 • Standard Plan: Includes core WAF and API security features to protect against common threats.
-• Advanced Plan: Offers advanced machine learning based WAF and API security features, Web Vulnerability Scanning (DAST),
-and Threat Analytics.
+• Advanced Plan: Offers advanced machine learning based WAF and API security features, Traffic Intelligence, Web
+Vulnerability Scanning (DAST), and Threat Analytics.
 • Enterprise Plan: Adds Automated Client-Side Security, Advanced Bot Protection, Global Server LB, additional custom rules
 and SOC-as-a-Service.
 • Cloud WAF Add-ons: SOC-as-a-Service (for Standard and Advanced Plans)
@@ -76,6 +80,8 @@ BOT DEFENSE
 Signature, Threshold, Biometric and Deception   
 Machine Learning based Bot Defense  
 Advanced Bot Protection 
+TRAFFIC INTELLIGENCE
+Traffic Intelligence  
 ACCOUNT TAKEOVER
 User Tracking  
 Session Fixation Protection  
@@ -110,11 +116,17 @@ Credential Stuffing Defense  
 
 **Table 2.5**
 
-| ACCOUNT TAKEOVER |  |
+| TRAFFIC INTELLIGENCE |  |
 | --- | --- |
 
 
 **Table 2.6**
+
+| ACCOUNT TAKEOVER |  |
+| --- | --- |
+
+
+**Table 2.7**
 
 |  |  |  |
 | --- | --- | --- |
@@ -406,4 +418,4 @@ tions may affect performance results. Nothing herein represents any binding comm
 that expressly warrants that the identified product will perform according to certain expressly-identified performance metrics and, in such event, only the specific performance metrics expressly identified in such binding written contract shall be binding on Fortinet. For absolute clarity, any
 such warranty will be limited to performance in the same ideal conditions as in Fortinet’s internal lab tests. Fortinet disclaims in full any covenants, representations, and guarantees pursuant hereto, whether express or implied. Fortinet reserves the right to change, modify, transfer, or otherwise
 revise this publication without notice, and the most current version of the publication shall be applicable.
-UCA-OG-R11-20260702
+UCA-OG-R12-20261119

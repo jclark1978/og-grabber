@@ -1,0 +1,30 @@
+{
+  "baseline_initialized": [],
+  "binary_only": [],
+  "checked_at": "2026-12-21T10:44:23.880006+00:00",
+  "comparison_complete": true,
+  "content_review_candidates": [
+    {
+      "added_skus": [],
+      "detail": "Extracted content changed; review diff for material ordering impact before notifying.",
+      "diff_path": "changes/diffs/2026-12-21T104423.880006_0000/og-fortiappsec.diff",
+      "guide_key": "og-fortiappsec",
+      "inventory_impact": "Mirrored text refreshed; review guide identity if replaced.",
+      "kind": "content_changed",
+      "local_path": "04. Unified AppSec and Cloud/og-fortiappsec.md",
+      "lookup_impact": "Review model, SKU, bundle, licensing, and ordering-rule differences.",
+      "pdf_sha256": "e07d84228c1ad9c03c9ef8b7eb3579c1caf4a7254a1cd5969f3249ebfa12606d",
+      "previous_pdf_sha256": "f41f8366f74b0ae82ac2f880f1fdec788cace8c8811524121c542def2aba3146",
+      "previous_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiappsec.pdf",
+      "removed_skus": [],
+      "title": "FortiAppSec Cloud",
+      "url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/og-fortiappsec.pdf"
+    }
+  ],
+  "discovery_error": null,
+  "discovery_only": [],
+  "discovery_verified": true,
+  "qualifying_changes": [],
+  "schema_version": 1,
+  "unverified": []
+}
